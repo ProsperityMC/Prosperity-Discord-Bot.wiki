@@ -1,28 +1,28 @@
 ## `/apply`
 
-### Purpose
+*Purpose*
 
 Sends a link to https://prosperitymc.net/apply/
 
-### Permissions
+*Permissions*
 
 Any
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/ban`
 
-### Purpose
+*Purpose*
 
 Bans a user
 
-### Permissions
+*Permissions*
 
 Kick & Ban Members
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -32,29 +32,29 @@ delete-messages | Number | False | The no. of days of messages to delete (otherw
 
 ## `/bot-info`
 
-### Purpose
+*Purpose*
 
 Sends a link to the GitHub Repository for the bot (see Preface for link)
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/embed preview`
 
-### Purpose
+*Purpose*
 
 Send an embed back to the user privately
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -62,15 +62,15 @@ embed | String | True | Valid JSON for a Discord Embed
 
 ## `/embed post`
 
-### Purpose
+*Purpose*
 
 Send an embed in the desired channel
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -79,15 +79,15 @@ channel | Channel | True | The channel to send the embed in
 
 ## `/error-messages channel`
 
-### Purpose
+*Purpose*
 
 Change the channel bot error messages are sent in
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -95,71 +95,71 @@ channel | Channel | True | The channel to send error messages in
 
 ## `/error-messages toggle`
 
-### Purpose
+*Purpose*
 
 Toggle on/off the error messages from the bot
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/github`
 
-### Purpose
+*Purpose*
 
 Sends a link to the GitHub Repository
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/god-armor`
 
-### Purpose
+*Purpose*
 
 Sends a link to Melon’s post about the best way to enchant armor
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/hibye`
 
-### Purpose
+*Purpose*
 
 Sends the most-used GIF in the server
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/kick`
 
-### Purpose
+*Purpose*
 
 Kicks a member from the server
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -168,15 +168,15 @@ reason | String | False | The reason for the kick
 
 ## `/leave set-channel`
 
-### Purpose
+*Purpose*
 
 Set the channel for leave messages to be sent in
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -184,15 +184,15 @@ channel | Channel | True | The channel to send leave messages in
 
 ## `/leave set-message`
 
-### Purpose
+*Purpose*
 
 Set the leave message
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -200,29 +200,29 @@ message | String | True | The leave message to send
 
 ## `/leave toggle`
 
-### Purpose
+*Purpose*
 
 Toggle on/off leave messages
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/link`
 
-### Purpose
+*Purpose*
 
 Link a Discord Account and a Minecraft Account
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -231,43 +231,43 @@ discord-user | User | True | The Discord user to link
 
 ## `/map`
 
-### Purpose
+*Purpose*
 
 Sends a link to the live map
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/ping`
 
-### Purpose
+*Purpose*
 
 Calculate Client and Web Socket Ping
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/players-online`
 
-### Purpose
+*Purpose*
 
 List the players online on a specific server
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description | Choices
 -- | -- | -- | -- | --
@@ -275,15 +275,15 @@ server | String | True | The server to list the players online | “Survival”,
 
 ## `/seed`
 
-### Purpose
+*Purpose*
 
 Sends the seed for the server
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description | Choices
 -- | -- | -- | -- | --
@@ -291,57 +291,57 @@ server | String | True | The server to list the seed for | “Survival”, “Cr
 
 ## `/spacebar`
 
-### Purpose
+*Purpose*
 
 Sends information on the use of the spacebar
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/specs`
 
-### Purpose
+*Purpose*
 
 Sends the “specs” of the server
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/tryit`
 
-### Purpose
+*Purpose*
 
 Sends a solution to common problems
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/uptime`
 
-### Purpose
+*Purpose*
 
 Send the uptime of a specific service
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description | Choices
 -- | -- | -- | -- | --
@@ -349,15 +349,15 @@ service | String | True | The service to fetch the uptime of | “Survival”, �
 
 ## `/welcome set-channel`
 
-### Purpose
+*Purpose*
 
 Set the channel for welcome messages
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -365,15 +365,15 @@ channel | Channel | True | The channel to send welcome messages in
 
 ## `/welcome set-message`
 
-### Purpose
+*Purpose*
 
 Set the welcome message
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -381,29 +381,29 @@ message | String | True | The welcome message to send
 
 ## `/welcome toggle`
 
-### Purpose
+*Purpose*
 
 Toggle on/off welcome messages
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 None
 
 ## `/whitelist add`
 
-### Purpose
+*Purpose*
 
 Manually add someone to the whitelist
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -412,15 +412,15 @@ discord-user | User | False | The Discord user to link to the User
 
 ## `/whitelist remove`
 
-### Purpose
+*Purpose*
 
 Manually remove someone from the whitelist
 
-### Permissions
+*Permissions*
 
 Kick/Ban Members (*de facto* the moderation team)
 
-### Arguments
+*Arguments*
 
 Argument | Type | Required? | Description
 -- | -- | -- | --
@@ -431,14 +431,14 @@ discord-user | User | False | The Discord user to remove from the whitelist
 
 ## `/world-age`
 
-### Purpose
+*Purpose*
 
 Send the current survival world age
 
-### Permissions
+*Permissions*
 
 None
 
-### Arguments
+*Arguments*
 
 None
