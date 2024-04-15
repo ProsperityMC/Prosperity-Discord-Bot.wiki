@@ -1,5 +1,3 @@
-# Commands
-
 ## `/apply`
 
 ### Purpose
